@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms moonx_reentrancy_blocked
+#print axioms moonx_underpaid_rejected
+#print axioms moonx_zero_owner_rejected
+#print axioms moonx_mint_preserves_cap
+#print axioms moonx_mint_conserves_supply_diff
+end LeanVerify
